@@ -1,0 +1,85 @@
+## eBook -  ASP.NET Core gRPC for WCF Developers
+
+### Release 1.0.1 (2021-01-06)
+
+*Reference commits :* [60aa2d5](https://github.com/dotnet/docs/pull/21984/commits/60aa2d586bc0d94dcbbc577a8d8dcec256abdf69), [ab5b64c](https://github.com/dotnet/docs/pull/21984/commits/ab5b64cb1631eacb4b340873ca7ad18b66293ebb), [8f6efd1](https://github.com/dotnet/docs/pull/21984/commits/8f6efd1ff72fdb5f6e2961893b9b93dc0cead081), [b6e478b](https://github.com/dotnet/docs/pull/21984/commits/b6e478b308f992c50a5ca628808cbc223c1cfbda), [00ac734](https://github.com/dotnet/docs/pull/21984/commits/00ac734513c56d419474d5ea7733955cc8ee2044), [08404c6](https://github.com/dotnet/docs/pull/21984/commits/08404c67e163eaf1930ebe36530c65f3becd5864), [d859546](https://github.com/dotnet/docs/pull/21984/commits/d8595461d6b1bcdc72cb7a71def016f2374a0c07)
+
+- Updates .NET 5 related content in the following pages : 
+    
+    - `SimpleStockTickerSample\grpc\SimpleStockTicker`
+    - `TraderSys.SimpleStockTickerServer.csproj` project related updates
+        - Updates project file.
+        - Updates `Grpc.AspNetCore` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package to version `2.34.0`
+    - `TraderSys.SimpleStockTickerServer.Client.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+    - `TraderSys.SimpleStockTickerServer.ClientConsole.csproj` project related udpates
+        - Updates project file. 
+        - Updates `Grpc.Net.Common` package version to `2.34.0-pre1`
+- `FullStockTickerSample\grpc\FullStockTicker`
+    - `TraderSys.FullStockTicker.Client.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Auth` package version to `2.34.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Net.Common` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+    - `TraderSys.FullStockTickerClientApp.csproj` project related updates 
+        - Updates project file. 
+        - Updates `Microsoft.Extensions.DependencyInjection` package version to `5.0.0`
+    - `TraderSys.FullStockTickerServer.csproj` project related updates
+        - Updates project file. 
+        - Updates `Grpc.AspNetCore` package version to `2.34.0-pre1`
+        - Updates `Grpc.Net.Common` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+        - Updates `Microsoft.AspNetCore.Authentication.Certificate` package version to `5.0.0`
+- `FullStockTickerSample\grpc\FullStockTickerAuth` - specific updates
+    - `TraderSys.FullStockTicker.Client.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Auth` package version to `2.34.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Net.Common` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+- `PortfoliosSample\grpc\TraderSys` project related updates
+    - `TraderSys.Portfolios.csproj` project related updates
+        - Updates project file. 
+        - Updates `Grpc.AspNetCore` package version to `2.32.0`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+        - Updates `Microsoft.AspNetCore.Authentication.JwtBearer` package version to `5.0.0`        
+    - `TraderSys.Portfolios.ClientConsole.csproj` project related updates
+        - Updates project file.
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+- `PortfoliosSample\grpc\TraderSysAuth` project related updates
+    - `TraderSys.Portfolios.csproj` project related updates
+        - Updates project file. 
+        - Updates `Grpc.AspNetCore` package version to `2.32.0`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+        - Updates `Microsoft.AspNetCore.Authentication.JwtBearer` package version to `5.0.0`
+    - `TraderSys.Portfolios.Client.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+    - `TraderSys.Portfolios.ClientConsole.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` package version to `3.14.0`
+        - Updates `Grpc.Net.ClientFactory` package version to `2.34.0-pre1`
+        - Updates `Grpc.Tools` package version to `2.34.0`
+- `KubernetesSample` 
+    - `StockData.csproj` project related updates
+        - Updates project file.
+        - Updates `Grpc.AspNetCore` package version to `2.34.0-pre1`
+        - Updates `Dockerfile`
+        - Corrects StockData API address
+    - `StockWeb.csproj` project related updates
+        - Updates project file. 
+        - Updates `Google.Protobuf` to version `3.14.0`
+        - Updates `Grpc.Net.ClientFactory` package to version `2.34.0-pre1`
+        - Updates `Grpc.Tools` package to version `2.34.0`
+        - Updates `Dockerfile`
