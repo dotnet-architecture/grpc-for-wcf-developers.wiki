@@ -1,10 +1,27 @@
 ## eBook -  ASP.NET Core gRPC for WCF Developers
 
+### Release 1.0.2 (2021-07-12)
+
+*Reference commits :* [4cb0a9e](https://github.com/dotnet/docs/commit/4cb0a9e21de75658e7c9b6ca31bab71a72d94642#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121), [eb05af3](https://github.com/dotnet/docs/commit/eb05af3be4391bd09e353e5f7f8562571d6dd83b#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121),[c16301d](https://github.com/dotnet/docs/commit/c16301dc12a6b1d6c1ab9c1a2e9e8f7f02b74d4c#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121), [db0a68a](https://github.com/dotnet/docs/commit/db0a68af78dfc5e5b7d7651495f5e396092c7d56#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121)
+
+*Contains following changes:*
+
+- Fixes build warnings.
+- Updates client library.
+- Updates channel credential.
+- Fixes typo.
+
+*Contributions :*
+
+We’d like to acknowledge and thank the following community members for their valuable contributions !
+
+[@Gimly](https://github.com/Gimly), [@Youssef1313](https://github.com/Youssef1313), [@stebet](https://github.com/stebet)
+
 ### Release 1.0.1 (2021-01-06)
 
 *Reference commits :* [60aa2d5](https://github.com/dotnet/docs/pull/21984/commits/60aa2d586bc0d94dcbbc577a8d8dcec256abdf69), [ab5b64c](https://github.com/dotnet/docs/pull/21984/commits/ab5b64cb1631eacb4b340873ca7ad18b66293ebb), [8f6efd1](https://github.com/dotnet/docs/pull/21984/commits/8f6efd1ff72fdb5f6e2961893b9b93dc0cead081), [b6e478b](https://github.com/dotnet/docs/pull/21984/commits/b6e478b308f992c50a5ca628808cbc223c1cfbda), [00ac734](https://github.com/dotnet/docs/pull/21984/commits/00ac734513c56d419474d5ea7733955cc8ee2044), [08404c6](https://github.com/dotnet/docs/pull/21984/commits/08404c67e163eaf1930ebe36530c65f3becd5864), [d859546](https://github.com/dotnet/docs/pull/21984/commits/d8595461d6b1bcdc72cb7a71def016f2374a0c07)
 
-- Updates .NET 5 related content in the following pages : 
+- Updates .NET 5 related content in the following pages :
     
     - `SimpleStockTickerSample\grpc\SimpleStockTicker`
     - `TraderSys.SimpleStockTickerServer.csproj` project related updates
