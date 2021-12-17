@@ -1,5 +1,22 @@
 ## eBook -  ASP.NET Core gRPC for WCF Developers
 
+### Release 6.0 (2021-12-17)
+
+*Reference commits :* [f805f52](https://github.com/dotnet/docs/pull/27521/commits/f805f524cc79161c70426116d55c6fe41791e230), [d5cf5ae](https://github.com/dotnet/docs/pull/27521/commits/d5cf5aead5dab635973ae3a5bfee7773dc6d3979), [d6e93d3](https://github.com/dotnet/docs/pull/27521/commits/d6e93d38b1bacb0d33e099cc4b06d30f7fa6a684), [ecaf5e5](https://github.com/dotnet/docs/pull/27521/commits/ecaf5e541897c7a49a3f7c31e53369f221648091), [42c3e17](https://github.com/dotnet/docs/pull/27521/commits/42c3e17e0d1dcf7797bc6760ab9253548650ec28), [297bffb](https://github.com/dotnet/docs/pull/27521/commits/297bffbebab1eebbd57838a32f523080b5fb4088), [6a0c76e](https://github.com/dotnet/docs/pull/27521/commits/6a0c76e89d092d53c36eb115166878c5c6318b58)
+
+- Updates .NET 6 related content in the following pages :
+    
+    - `ASP.NET Core gRPC for WCF Developers`
+    - `Migrate a WCF solution to gRPC`
+    - `Create a new ASP.NET Core gRPC project`
+    - `Migrate a WCF request-reply service to a gRPC unary RPC`
+    - `Migrate WCF duplex services to gRPC`
+    - `Application Performance Management`
+    - `Add authentication and authorization to the server`
+    - `gRPC in production`
+    - `Create Docker images`
+    - `Run services on Kubernetes`
+
 ### Release 1.0.2 (2021-07-12)
 
 *Reference commits :* [4cb0a9e](https://github.com/dotnet/docs/commit/4cb0a9e21de75658e7c9b6ca31bab71a72d94642#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121), [eb05af3](https://github.com/dotnet/docs/commit/eb05af3be4391bd09e353e5f7f8562571d6dd83b#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121),[c16301d](https://github.com/dotnet/docs/commit/c16301dc12a6b1d6c1ab9c1a2e9e8f7f02b74d4c#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121), [db0a68a](https://github.com/dotnet/docs/commit/db0a68af78dfc5e5b7d7651495f5e396092c7d56#diff-50119a5ac0ad79262d5a525340451f74efcce0546eb1177794e58b291fa9a121)
